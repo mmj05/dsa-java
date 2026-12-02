@@ -1,6 +1,6 @@
 # DSA Practice (Java)
 
-Data structures & algorithms practice for entry-level SWE interviews. Java 21, Maven, JUnit 5.
+Data structures & algorithms practice for entry-level SWE interviews. Java 25, Maven, JUnit 5.
 
 ## Layout
 - `src/main/java/dsa/<pattern>/` — solutions, one class per problem. The header comment holds the approach and complexity.
